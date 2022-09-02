@@ -6,9 +6,10 @@ Si presenta come una finestra per la scelta del/dei file da inviare.
 Una volta scelto i file si inviano mediante una finestra che prima instaura la connessione con il server, una volta instaurata la connessione i file 
 vengono salvati sul server.
 
-### Packages 
-
 E'presente una finestra per le Impostazioni di rete, quali server, porta e che protocollo usare ( FTP o SFTP).
+
+### Packages
+[...]
 
 ## Server
 
